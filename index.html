@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Weather-Cast is a modern weather dashboard built using HTML, CSS and Vanilla JavaScript. It provides live weather updates, 5-day forecasts, geolocation support, recent searches, local storage caching, dynamic themes and responsive design.">
+
+    <title>Weather-Cast 🌦</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<main class="container">
+
+    <!-- ================= Header ================= -->
+
+    <header class="header">
+
+        <h1>
+            🌦 Weather-Cast
+        </h1>
+
+        <button id="themeBtn"
+                aria-label="Toggle Dark Mode">
+            🌙
+        </button>
+
+    </header>
+
+    <!-- ================= Search ================= -->
+
+    <section class="search-section">
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Search city..."
+                autocomplete="off"
+                aria-label="Enter City">
+
+            <button
+                id="searchBtn">
+                🔍 Search
+            </button>
+
+        </div>
+
+        <button
+            id="locationBtn"
+            class="location-btn">
+            📍 Current Location
+        </button>
+
+    </section>
+
+    <!-- ================= Loading ================= -->
+
+    <div
+        id="loading"
+        class="loading">
+
+        <div class="loader"></div>
+
+        <p>
+            Fetching Weather...
+        </p>
+
+    </div>
+
+    <!-- ================= Error ================= -->
+
+    <div
+        id="errorMessage"
+        class="error-message">
+    </div>
+
+    <!-- ================= Hero ================= -->
+
+    <section class="hero-section">
+
+        <img
+            id="weatherIcon"
+            src=""
+            alt="Weather Icon">
+
+        <h2 id="temperature">
+            --°C
+        </h2>
+
+        <h3 id="condition">
+            --
+        </h3>
+
+        <h1 id="cityName">
+            Search a City
+        </h1>
+
+        <p id="dateTime">
+            --
+        </p>
+
+    </section>
+
+    <!-- ================= Weather Cards ================= -->
+
+    <section class="weather-grid">
+
+        <div class="card">
+
+            <span>🌡</span>
+
+            <h3>Feels Like</h3>
+
+            <p id="feelsLike">
+                --
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <span>💧</span>
+
+            <h3>Humidity</h3>
+
+            <p id="humidity">
+                --
+            </p>
+
+            <div class="humidity-bar">
+
+                <div id="humidityProgress"></div>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <span>🌬</span>
+
+            <h3>Wind</h3>
+
+            <p id="wind">
+                --
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <span>👁</span>
+
+            <h3>Visibility</h3>
+
+            <p id="visibility">
+                --
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <span>🌡</span>
+
+            <h3>Pressure</h3>
+
+            <p id="pressure">
+                --
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <span>☀</span>
+
+            <h3>UV Index</h3>
+
+            <p id="uv">
+                --
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= Sun Times ================= -->
+
+    <section class="sun-grid">
+
+        <div class="card">
+
+            <h3>
+                🌅 Sunrise
+            </h3>
+
+            <p id="sunrise">
+                --
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>
+                🌇 Sunset
+            </h3>
+
+            <p id="sunset">
+                --
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= Forecast ================= -->
+
+    <section class="forecast-section">
+
+        <h2>
+            5-Day Forecast
+        </h2>
+
+        <div
+            id="forecastCards"
+            class="forecast-grid">
+
+        </div>
+
+    </section>
+
+    <!-- ================= Recent ================= -->
+
+    <section class="recent-section">
+
+        <h2>
+            Recent Searches
+        </h2>
+
+        <div
+            id="recentSearches"
+            class="recent-searches">
+
+        </div>
+
+    </section>
+
+    <!-- ================= Footer ================= -->
+
+    <footer>
+
+        <p>
+
+            Last Updated :
+
+            <span id="lastUpdated">
+
+                --
+
+            </span>
+
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
